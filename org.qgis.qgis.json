@@ -667,11 +667,11 @@
                                 {
                                     "type": "git",
                                     "url": "https://github.com/ebiggers/libdeflate.git",
-                                    "tag": "v1.26",
+                                    "tag": "v1.27",
                                     "x-checker-data": {
                                         "type": "git"
                                     },
-                                    "commit": "92e6a0db9fa848d742f9eb286c92afc60f2c3dda"
+                                    "commit": "d168ceba9e89e6db03f463dfb0b05e1cf5dd2cf3"
                                 }
                             ]
                         },
@@ -928,8 +928,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://ftp.gnu.org/gnu/gsl/gsl-2.8.tar.gz",
-                            "sha256": "6a99eeed15632c6354895b1dd542ed5a855c0f15d9ad1326c6fe2b2c9e423190",
+                            "url": "https://ftp.gnu.org/gnu/gsl/gsl-2.9.tar.gz",
+                            "sha256": "9af74cd9f2dde82f36eb9bab12b6c56e408f2f635f56e0b117cb29ba6dd1b31e",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 1267,
@@ -1214,8 +1214,8 @@
                         },
                         {
                             "type": "file",
-                            "url": "https://files.pythonhosted.org/packages/23/ad/28ecd7cb894d172f3c9c80a075eeeb2017ac62e3632cee05a5f9493547eb/lxml-6.1.3.tar.gz",
-                            "sha256": "45222d94ddd511536f3b2f7d9deae3b2339b4ce0f075f1ca25703b07cad9dd21",
+                            "url": "https://files.pythonhosted.org/packages/7c/b6/bf9f4746ced527642368ca56a9afe7f8c640fbf672c0f3d64d90f3d4a11f/lxml-6.2.1.tar.gz",
+                            "sha256": "6cb01e7459e7a99d0e446ef323ec4e2c50549407d606756d1ed5f3e0dc82b8c6",
                             "x-checker-data": {
                                 "type": "pypi",
                                 "name": "lxml"
