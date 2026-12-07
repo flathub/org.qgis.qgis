@@ -243,6 +243,29 @@
                     ]
                 },
                 {
+                    "name": "opencl-headers",
+                    "buildsystem": "cmake-ninja",
+                    "config-opts": [
+                        "-DBUILD_TESTING=OFF"
+                    ],
+                    "cleanup": [
+                        "*"
+                    ],
+                    "sources": [
+                        {
+                            "type": "archive",
+                            "url": "https://github.com/KhronosGroup/OpenCL-Headers/archive/refs/tags/v2025.07.22.tar.gz",
+                            "sha256": "98f0a3ea26b4aec051e533cb1750db2998ab8e82eda97269ed6efe66ec94a240",
+                            "x-checker-data": {
+                                "type": "anitya",
+                                "project-id": 223257,
+                                "stable-only": true,
+                                "url-template": "https://github.com/KhronosGroup/OpenCL-Headers/archive/refs/tags/v$version.tar.gz"
+                            }
+                        }
+                    ]
+                },
+                {
                     "name": "gdal",
                     "buildsystem": "cmake-ninja",
                     "config-opts": [
@@ -1415,6 +1438,29 @@
                                 "project-id": 322269,
                                 "stable-only": true,
                                 "url-template": "https://github.com/google/draco/archive/refs/tags/$version.tar.gz"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "opencl-clhpp",
+                    "buildsystem": "simple",
+                    "build-commands": [
+                        "cp -a include/CL/. /app/include/CL/"
+                    ],
+                    "cleanup": [
+                        "*"
+                    ],
+                    "sources": [
+                        {
+                            "type": "archive",
+                            "url": "https://github.com/KhronosGroup/OpenCL-CLHPP/archive/refs/tags/v2025.07.22.tar.gz",
+                            "sha256": "c1031afde6e9eb042e6fcfbc17078f4b437a7e8d55482a1ca6e0fa762d262a89",
+                            "x-checker-data": {
+                                "type": "anitya",
+                                "project-id": 223257,
+                                "stable-only": true,
+                                "url-template": "https://github.com/KhronosGroup/OpenCL-CLHPP/archive/refs/tags/v$version.tar.gz"
                             }
                         }
                     ]
