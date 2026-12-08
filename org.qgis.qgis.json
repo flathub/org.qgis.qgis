@@ -254,8 +254,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/KhronosGroup/OpenCL-Headers/archive/refs/tags/v2025.07.22.tar.gz",
-                            "sha256": "98f0a3ea26b4aec051e533cb1750db2998ab8e82eda97269ed6efe66ec94a240",
+                            "url": "https://github.com/KhronosGroup/OpenCL-Headers/archive/refs/tags/v2026.05.29.tar.gz",
+                            "sha256": "d9e6c48357de5002da11ce45de600e0c3ffe6ab4f628a3b9fe2b38603161658a",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 223257,
@@ -830,11 +830,11 @@
                                 {
                                     "type": "git",
                                     "url": "https://github.com/Esri/lerc.git",
-                                    "tag": "v4.3.0",
+                                    "tag": "v4.3.1",
                                     "x-checker-data": {
                                         "type": "git"
                                     },
-                                    "commit": "bbd9531494ac54e49134a19acf4faab4d5cbb7cd"
+                                    "commit": "41fcb1e42c45a57316f532b9dd775454966d5e6f"
                                 }
                             ]
                         }
@@ -1454,8 +1454,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/KhronosGroup/OpenCL-CLHPP/archive/refs/tags/v2025.07.22.tar.gz",
-                            "sha256": "c1031afde6e9eb042e6fcfbc17078f4b437a7e8d55482a1ca6e0fa762d262a89",
+                            "url": "https://github.com/KhronosGroup/OpenCL-CLHPP/archive/refs/tags/v2026.05.29.tar.gz",
+                            "sha256": "fafb4fd202d113992c009d46e6358e70076167e62a5baeb377fe813033a2655e",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 223257,
