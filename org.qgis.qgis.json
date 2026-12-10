@@ -40,6 +40,9 @@
             "name": "qgis",
             "buildsystem": "cmake-ninja",
             "builddir": true,
+            "post-install": [
+                "ln -s \"/usr/lib/${FLATPAK_ARCH}-linux-gnu/libOpenCL.so.1\" \"$FLATPAK_DEST/lib/libOpenCL.so\""
+            ],
             "sources": [
                 {
                     "type": "archive",
