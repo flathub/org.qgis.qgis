@@ -74,12 +74,12 @@
                         {
                             "type": "git",
                             "url": "https://github.com/OSGeo/PROJ.git",
-                            "tag": "9.9.0",
+                            "tag": "9.9.1",
                             "x-checker-data": {
                                 "type": "git",
                                 "tag-pattern": "^([0-9.]+)$"
                             },
-                            "commit": "1df2be61c0e4732aa1326126113776b291ae7657"
+                            "commit": "d1010a905d16ba495afd2c0f2c5af871cf1210e2"
                         }
                     ]
                 },
@@ -321,8 +321,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://download.osgeo.org/gdal/3.13.3/gdal-3.13.3.tar.xz",
-                            "sha256": "a3348c2102dd91962290007d7c293b467bb1b0cd89f086f24bb97b9b653a9804",
+                            "url": "https://download.osgeo.org/gdal/3.13.4/gdal-3.13.4.tar.xz",
+                            "sha256": "25a42ef83b89f24686aea4f6ef83c245c507100a3733543512dad468209d819b",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 881,
@@ -436,8 +436,8 @@
                             "sources": [
                                 {
                                     "type": "archive",
-                                    "url": "https://sourceforge.net/projects/arma/files/armadillo-15.8.0.tar.xz",
-                                    "sha256": "84cba6695fa523a7bf9d46bd20d000c4d4f108fbdc15ba45c294d507f5def880",
+                                    "url": "https://sourceforge.net/projects/arma/files/armadillo-15.8.1.tar.xz",
+                                    "sha256": "16f3248cb9c6479ee99e0e7e8e50a1b2f9597b1a0a7190861a7552b8516263a2",
                                     "x-checker-data": {
                                         "type": "anitya",
                                         "project-id": 7006,
@@ -1065,8 +1065,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz",
-                            "sha256": "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a",
+                            "url": "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz",
+                            "sha256": "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4",
                             "x-checker-data": {
                                 "type": "pypi",
                                 "name": "PyYAML",
@@ -1137,8 +1137,8 @@
                         },
                         {
                             "type": "file",
-                            "url": "https://files.pythonhosted.org/packages/1a/b2/3b613e8a32f9de30d202ae40031f4946248eb716797a3ecb4fc9d9610ef5/idna-3.21-py3-none-any.whl",
-                            "sha256": "387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7",
+                            "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+                            "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
                             "x-checker-data": {
                                 "type": "pypi",
                                 "name": "idna",
@@ -1217,8 +1217,8 @@
                         },
                         {
                             "type": "file",
-                            "url": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl",
-                            "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+                            "url": "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl",
+                            "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
                             "x-checker-data": {
                                 "type": "pypi",
                                 "name": "urllib3",
@@ -1391,8 +1391,8 @@
                         {
                             "type": "git",
                             "url": "https://github.com/protocolbuffers/protobuf.git",
-                            "tag": "v36.2",
-                            "commit": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
+                            "tag": "v37.0",
+                            "commit": "0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3",
                             "x-checker-data": {
                                 "type": "git"
                             }
