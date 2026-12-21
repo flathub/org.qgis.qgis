@@ -1394,8 +1394,8 @@
                         {
                             "type": "git",
                             "url": "https://github.com/protocolbuffers/protobuf.git",
-                            "tag": "v36.2",
-                            "commit": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
+                            "tag": "v37.1",
+                            "commit": "cd9ea386b0feb3983d4e9ea59bd5c07bd36f8183",
                             "x-checker-data": {
                                 "type": "git"
                             }
