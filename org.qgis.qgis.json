@@ -46,8 +46,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://qgis.org/downloads/qgis-4.4.0.tar.bz2",
-                    "sha256": "1080c2c27e90c77d149ed3fee4f7098847ce4ecb37aec599ed296cd549bda454",
+                    "url": "https://qgis.org/downloads/qgis-4.4.1.tar.bz2",
+                    "sha256": "78b2b8194bfbd7f267a77d4ab6f3887ffbc767d433a5a854ac67ce706085dd03",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 5779,
@@ -1394,8 +1394,8 @@
                         {
                             "type": "git",
                             "url": "https://github.com/protocolbuffers/protobuf.git",
-                            "tag": "v36.2",
-                            "commit": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
+                            "tag": "v37.1",
+                            "commit": "cd9ea386b0feb3983d4e9ea59bd5c07bd36f8183",
                             "x-checker-data": {
                                 "type": "git"
                             }
