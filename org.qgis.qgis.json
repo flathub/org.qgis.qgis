@@ -46,8 +46,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://qgis.org/downloads/qgis-4.4.0.tar.bz2",
-                    "sha256": "1080c2c27e90c77d149ed3fee4f7098847ce4ecb37aec599ed296cd549bda454",
+                    "url": "https://qgis.org/downloads/qgis-4.4.1.tar.bz2",
+                    "sha256": "78b2b8194bfbd7f267a77d4ab6f3887ffbc767d433a5a854ac67ce706085dd03",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 5779,
@@ -257,8 +257,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/KhronosGroup/OpenCL-Headers/archive/refs/tags/v2026.05.29.tar.gz",
-                            "sha256": "d9e6c48357de5002da11ce45de600e0c3ffe6ab4f628a3b9fe2b38603161658a",
+                            "url": "https://github.com/KhronosGroup/OpenCL-Headers/archive/refs/tags/v2026.12.21.tar.gz",
+                            "sha256": "b9772a73e67dec655af06ba7f19c6b34f6f6b67f379728b5a44cf07e39eb2184",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 223257,
@@ -1394,8 +1394,8 @@
                         {
                             "type": "git",
                             "url": "https://github.com/protocolbuffers/protobuf.git",
-                            "tag": "v36.2",
-                            "commit": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
+                            "tag": "v37.1",
+                            "commit": "cd9ea386b0feb3983d4e9ea59bd5c07bd36f8183",
                             "x-checker-data": {
                                 "type": "git"
                             }
@@ -1457,8 +1457,8 @@
                     "sources": [
                         {
                             "type": "archive",
-                            "url": "https://github.com/KhronosGroup/OpenCL-CLHPP/archive/refs/tags/v2026.05.29.tar.gz",
-                            "sha256": "fafb4fd202d113992c009d46e6358e70076167e62a5baeb377fe813033a2655e",
+                            "url": "https://github.com/KhronosGroup/OpenCL-CLHPP/archive/refs/tags/v2026.12.21.tar.gz",
+                            "sha256": "188f7dce0c5d1392252a50eb49ab878852a367029c0d78af4129c99584b19a5c",
                             "x-checker-data": {
                                 "type": "anitya",
                                 "project-id": 223257,
