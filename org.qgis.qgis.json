@@ -118,27 +118,6 @@
                     ]
                 },
                 {
-                    "name": "minizip",
-                    "buildsystem": "cmake-ninja",
-                    "config-opts": [
-                        "-DZLIB_BUILD_MINIZIP=ON",
-                        "-DMINIZIP_INSTALL=ON"
-                    ],
-                    "subdir": "contrib/minizip",
-                    "sources": [
-                        {
-                            "type": "git",
-                            "url": "https://github.com/madler/zlib",
-                            "tag": "v1.4",
-                            "x-checker-data": {
-                                "type": "git",
-                                "tag-pattern": "^v(.+)$"
-                            },
-                            "commit": "99623ef7097352da7993ba614161fd6a311e046e"
-                        }
-                    ]
-                },
-                {
                     "name": "spatialite",
                     "config-opts": [
                         "prefix=/app",
@@ -1020,25 +999,6 @@
                     ]
                 },
                 {
-                    "name": "python-setuptools",
-                    "buildsystem": "simple",
-                    "build-commands": [
-                        "python3 setup.py build",
-                        "python3 setup.py install --prefix=/app --root=/ --optimize=1"
-                    ],
-                    "sources": [
-                        {
-                            "type": "git",
-                            "url": "https://github.com/pypa/setuptools.git",
-                            "tag": "v84.2.1",
-                            "x-checker-data": {
-                                "type": "git"
-                            },
-                            "commit": "3895f9829fc0e51882981773a823a658eb1d1636"
-                        }
-                    ]
-                },
-                {
                     "name": "pyproj",
                     "buildsystem": "simple",
                     "build-commands": [
@@ -1309,27 +1269,6 @@
                     ],
                     "modules": [
                         "shared-modules/glu/glu-9.json"
-                    ]
-                },
-                {
-                    "name": "python3-markupsafe",
-                    "buildsystem": "simple",
-                    "ensure-writable": [
-                        "/lib/python*/site-packages/easy-install.pth"
-                    ],
-                    "sources": [
-                        {
-                            "type": "file",
-                            "url": "https://files.pythonhosted.org/packages/38/9b/e422a865e1d5d57d0e509b4e0bf1c1a70a7f6382c29a5aa428df994c8bc8/markupsafe-3.0.4.tar.gz",
-                            "sha256": "2e9ad7dd851bf45fab9f75cbff4cb493fee9979e8d8c7c9c3ee119022518edd6",
-                            "x-checker-data": {
-                                "type": "pypi",
-                                "name": "MarkupSafe"
-                            }
-                        }
-                    ],
-                    "build-commands": [
-                        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"MarkupSafe\" --no-build-isolation"
                     ]
                 },
                 {
