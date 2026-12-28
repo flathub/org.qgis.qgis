@@ -1,9 +1,7 @@
 {
     "id": "org.qgis.qgis",
-    "base": "com.riverbankcomputing.PyQt.BaseApp",
-    "base-version": "6.11",
     "runtime": "org.kde.Platform",
-    "runtime-version": "6.11",
+    "runtime-version": "6.12",
     "sdk": "org.kde.Sdk",
     "command": "qgis",
     "rename-appdata-file": "org.qgis.qgis.appdata.xml",
@@ -21,7 +19,7 @@
     "separate-locales": false,
     "build-options": {
         "env": {
-            "PYTHONPATH": "/app/lib/python3.13/site-packages:/usr/lib/python3.13/site-packages"
+            "PYTHONPATH": "/app/lib/python3.14/site-packages:/usr/lib/python3.14/site-packages"
         }
     },
     "cleanup": [
@@ -116,27 +114,6 @@
                             "commit": "4a3bd449b9f2858d31a4619ba60bae6d1d30b77d",
                             "tag": "2.0.0",
                             "//": "Cannot build QGIS using libspatialindex >= 2.1"
-                        }
-                    ]
-                },
-                {
-                    "name": "minizip",
-                    "buildsystem": "cmake-ninja",
-                    "config-opts": [
-                        "-DZLIB_BUILD_MINIZIP=ON",
-                        "-DMINIZIP_INSTALL=ON"
-                    ],
-                    "subdir": "contrib/minizip",
-                    "sources": [
-                        {
-                            "type": "git",
-                            "url": "https://github.com/madler/zlib",
-                            "tag": "v1.4",
-                            "x-checker-data": {
-                                "type": "git",
-                                "tag-pattern": "^v(.+)$"
-                            },
-                            "commit": "99623ef7097352da7993ba614161fd6a311e046e"
                         }
                     ]
                 },
@@ -518,6 +495,10 @@
                                         "url-template": "https://github.com/libkml/libkml/archive/$version.tar.gz",
                                         "stable-only": true
                                     }
+                                },
+                                {
+                                    "type": "patch",
+                                    "path": "libkml-intrusive-ptr.patch"
                                 }
                             ]
                         },
@@ -982,7 +963,7 @@
                         "sed -e 's|\\(qsci.path\\) = .*|\\1 = /app/share/qt|' -i src/qscintilla.pro",
                         "sed -e 's|\\(features.path\\) = .*|\\1 = /app/lib/qt/mkspecs/features|' -i src/qscintilla.pro",
                         "cd src/ && QMAKEFEATURES=$PWD/src/features/ qmake && qmake -set prefix /app && make -j ${FLATPAK_BUILDER_N_JOBS:-`nproc`} && PREFIX=/app DESTDIR=/banana make install",
-                        "cd Python && mv pyproject{-qt5,}.toml && sip-build --no-make --qsci-features-dir ../src/features --qsci-include-dir ../src --qsci-library-dir ../src --api-dir /app/share/qt/qsci/api/python --target-dir=/app/lib/python3.13/site-packages && make -C build -j ${FLATPAK_BUILDER_N_JOBS:-`nproc`} && make -C build install"
+                        "cd Python && mv pyproject{-qt5,}.toml && sip-build --no-make --qsci-features-dir ../src/features --qsci-include-dir ../src --qsci-library-dir ../src --api-dir /app/share/qt/qsci/api/python --target-dir=/app/lib/python3.14/site-packages && make -C build -j ${FLATPAK_BUILDER_N_JOBS:-`nproc`} && make -C build install"
                     ]
                 },
                 {
@@ -1018,25 +999,6 @@
                                 "type": "pypi",
                                 "name": "future"
                             }
-                        }
-                    ]
-                },
-                {
-                    "name": "python-setuptools",
-                    "buildsystem": "simple",
-                    "build-commands": [
-                        "python3 setup.py build",
-                        "python3 setup.py install --prefix=/app --root=/ --optimize=1"
-                    ],
-                    "sources": [
-                        {
-                            "type": "git",
-                            "url": "https://github.com/pypa/setuptools.git",
-                            "tag": "v84.2.1",
-                            "x-checker-data": {
-                                "type": "git"
-                            },
-                            "commit": "3895f9829fc0e51882981773a823a658eb1d1636"
                         }
                     ]
                 },
@@ -1311,27 +1273,6 @@
                     ],
                     "modules": [
                         "shared-modules/glu/glu-9.json"
-                    ]
-                },
-                {
-                    "name": "python3-markupsafe",
-                    "buildsystem": "simple",
-                    "ensure-writable": [
-                        "/lib/python*/site-packages/easy-install.pth"
-                    ],
-                    "sources": [
-                        {
-                            "type": "file",
-                            "url": "https://files.pythonhosted.org/packages/38/9b/e422a865e1d5d57d0e509b4e0bf1c1a70a7f6382c29a5aa428df994c8bc8/markupsafe-3.0.4.tar.gz",
-                            "sha256": "2e9ad7dd851bf45fab9f75cbff4cb493fee9979e8d8c7c9c3ee119022518edd6",
-                            "x-checker-data": {
-                                "type": "pypi",
-                                "name": "MarkupSafe"
-                            }
-                        }
-                    ],
-                    "build-commands": [
-                        "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"MarkupSafe\" --no-build-isolation"
                     ]
                 },
                 {
